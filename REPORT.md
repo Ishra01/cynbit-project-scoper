@@ -58,4 +58,5 @@ I have not measured any effect on conversion; that needs real traffic. A sensibl
 - Production use needs a consent notice and data retention policy, in line with India's DPDP Act, 2023.
 
 ## 7. Tools used
-I used an AI assistant (Claude) in planning and writing this prototype, then reviewed, ran and deployed it myself.
+## 7. Tools used
+I used Claude, an AI assistant, to help plan the feature and to write most of the code, tests and documentation. I set up the Neon database, published the repository, deployed the app on Vercel and am responsible for the final submission.
