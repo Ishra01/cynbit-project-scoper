@@ -2,7 +2,7 @@
 
 A guided project intake for [cynbit.in](https://www.cynbit.in/contact), built as a Full Stack Developer Intern assessment. It is a prototype and is not affiliated with the live site.
 
-**Live demo:** _add your Vercel URL_ · **Report:** [REPORT.md](REPORT.md)
+**Live demo:** https://cynbit-project-scoper-sage.vercel.app/ · **Report:** [REPORT.md](REPORT.md)
 
 ![First step of the Project Scoper](docs/step-1.png)
 
