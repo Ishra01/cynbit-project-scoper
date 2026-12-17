@@ -11,7 +11,7 @@ export const STAGES = ["Just an idea", "Designs or specs ready", "Improving a li
 export const BUDGETS = ["Under ₹1 lakh", "₹1–5 lakh", "₹5–15 lakh", "Over ₹15 lakh", "Need help estimating"] as const;
 export const TIMELINES = ["Within 1 month", "1–3 months", "3–6 months", "Flexible"] as const;
 
-const choose = { errorMap: () => ({ message: "Please choose an option" }) };
+const choose = { error: () => "Please choose an option" };
 
 export const steps = [
   z.object({ service: z.enum(SERVICES, choose) }),
